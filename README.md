@@ -1,5 +1,7 @@
 # NAZAR — Local Privacy Firewall for AI Agents
 
+[![CI](https://github.com/Yash-kitcoek/NAZAR/actions/workflows/ci.yml/badge.svg)](https://github.com/Yash-kitcoek/NAZAR/actions/workflows/ci.yml)
+
 > **Tagline:** Local Privacy Firewall for AI Agents  
 > **Status:** Production-Ready (Phases 0–12 Fully Implemented & Tested)  
 > **Core Architecture:** Manifest V3 Browser Extension + Standalone Local Image Privacy Filter
